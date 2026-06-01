@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculadora de Frete</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Calculadora de Frete</h1>
+
+        <form action="/calcular" method="POST">
+
+            <label>CEP de origem:</label>
+            <input type="text" name="cep_origem" required>
+
+            <label>CEP de destino:</label>
+            <input type="text" name="cep_destino" required>
+
+            <label>Peso do produto (kg):</label>
+            <input type="number" name="peso" step="0.1" required>
+
+            <label>Altura (cm):</label>
+            <input type="number" name="altura" required>
+
+            <label>Largura (cm):</label>
+            <input type="number" name="largura" required>
+
+            <label>Comprimento (cm):</label>
+            <input type="number" name="comprimento" required>
+
+            <button type="submit">
+                Calcular Frete
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resultado do Frete</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Resultado do Frete</h1>
+
+        <p><strong>CEP Origem:</strong> {{ cep_origem }}</p>
+
+        <p><strong>CEP Destino:</strong> {{ cep_destino }}</p>
+
+        <p><strong>Peso:</strong> {{ peso }} kg</p>
+
+        <p><strong>Altura:</strong> {{ altura }} cm</p>
+
+        <p><strong>Largura:</strong> {{ largura }} cm</p>
+
+        <p><strong>Comprimento:</strong> {{ comprimento }} cm</p>
+
+        <hr>
+
+        <p><strong>Peso cúbico:</strong> {{ peso_cubico }} kg</p>
+
+        <p><strong>Peso considerado:</strong> {{ peso_final }} kg</p>
+
+        <h2>Valor do frete: R$ {{ valor_frete }}</h2>
+
+        <a href="/">Voltar</a>
+
+    </div>
+
+</body>
+</html>
